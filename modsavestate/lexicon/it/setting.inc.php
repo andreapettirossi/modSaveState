@@ -1,0 +1,22 @@
+<?php
+$_lang['area_modsavestate_general'] = 'Impostazioni generali';
+$_lang['area_modsavestate_editors'] = 'Editor';
+$_lang['area_modsavestate_appearance'] = 'Aspetto';
+$_lang['setting_modsavestate.enabled'] = 'Attiva modSaveState';
+$_lang['setting_modsavestate.enabled_desc'] = 'Mostra lo stato sulle schede selezionate.';
+$_lang['setting_modsavestate.saved_color'] = 'Colore del pulsante Salvato';
+$_lang['setting_modsavestate.saved_color_desc'] = 'Usa un colore scuro #RRGGBB per il testo bianco. Predefinito #495057.';
+$_lang['setting_modsavestate.saved_label'] = 'Mostra la scritta Salvato';
+$_lang['setting_modsavestate.saved_label_desc'] = 'Seleziona No per mantenere la dicitura Salva.';
+$_lang['setting_modsavestate.animation'] = 'Animazione di salvataggio';
+$_lang['setting_modsavestate.animation_desc'] = 'Mostra un indicatore animato durante il salvataggio.';
+$_lang['setting_modsavestate.resource_enabled'] = 'Risorse';
+$_lang['setting_modsavestate.resource_enabled_desc'] = 'Mostra lo stato di salvataggio in Risorse.';
+$_lang['setting_modsavestate.template_enabled'] = 'Template';
+$_lang['setting_modsavestate.template_enabled_desc'] = 'Mostra lo stato di salvataggio in Template.';
+$_lang['setting_modsavestate.chunk_enabled'] = 'Chunks';
+$_lang['setting_modsavestate.chunk_enabled_desc'] = 'Mostra lo stato di salvataggio in Chunks.';
+$_lang['setting_modsavestate.snippet_enabled'] = 'Snippet';
+$_lang['setting_modsavestate.snippet_enabled_desc'] = 'Mostra lo stato di salvataggio in Snippet.';
+$_lang['setting_modsavestate.plugin_enabled'] = 'Plugin';
+$_lang['setting_modsavestate.plugin_enabled_desc'] = 'Mostra lo stato di salvataggio in Plugin.';

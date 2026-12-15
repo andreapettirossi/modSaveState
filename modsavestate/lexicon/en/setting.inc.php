@@ -1,0 +1,22 @@
+<?php
+$_lang['area_modsavestate_general'] = 'General settings';
+$_lang['area_modsavestate_editors'] = 'Editors';
+$_lang['area_modsavestate_appearance'] = 'Appearance';
+$_lang['setting_modsavestate.enabled'] = 'Enable modSaveState';
+$_lang['setting_modsavestate.enabled_desc'] = 'Show save status on selected forms.';
+$_lang['setting_modsavestate.saved_color'] = 'Saved button color';
+$_lang['setting_modsavestate.saved_color_desc'] = 'Use a dark #RRGGBB color for white text. Default #495057.';
+$_lang['setting_modsavestate.saved_label'] = 'Show Saved label';
+$_lang['setting_modsavestate.saved_label_desc'] = 'Select No to keep the Save label.';
+$_lang['setting_modsavestate.animation'] = 'Saving animation';
+$_lang['setting_modsavestate.animation_desc'] = 'Show a spinner while saving.';
+$_lang['setting_modsavestate.resource_enabled'] = 'Resources';
+$_lang['setting_modsavestate.resource_enabled_desc'] = 'Show save status in Resources.';
+$_lang['setting_modsavestate.template_enabled'] = 'Templates';
+$_lang['setting_modsavestate.template_enabled_desc'] = 'Show save status in Templates.';
+$_lang['setting_modsavestate.chunk_enabled'] = 'Chunks';
+$_lang['setting_modsavestate.chunk_enabled_desc'] = 'Show save status in Chunks.';
+$_lang['setting_modsavestate.snippet_enabled'] = 'Snippets';
+$_lang['setting_modsavestate.snippet_enabled_desc'] = 'Show save status in Snippets.';
+$_lang['setting_modsavestate.plugin_enabled'] = 'Plugins';
+$_lang['setting_modsavestate.plugin_enabled_desc'] = 'Show save status in Plugins.';

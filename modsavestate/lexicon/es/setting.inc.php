@@ -1,0 +1,22 @@
+<?php
+$_lang['area_modsavestate_general'] = 'Ajustes generales';
+$_lang['area_modsavestate_editors'] = 'Editores';
+$_lang['area_modsavestate_appearance'] = 'Aspecto';
+$_lang['setting_modsavestate.enabled'] = 'Activar modSaveState';
+$_lang['setting_modsavestate.enabled_desc'] = 'Muestra el estado en los formularios seleccionados.';
+$_lang['setting_modsavestate.saved_color'] = 'Color del botón Guardado';
+$_lang['setting_modsavestate.saved_color_desc'] = 'Usa un color oscuro #RRGGBB para el texto blanco. Predeterminado #495057.';
+$_lang['setting_modsavestate.saved_label'] = 'Mostrar etiqueta Guardado';
+$_lang['setting_modsavestate.saved_label_desc'] = 'Selecciona No para conservar el texto Guardar.';
+$_lang['setting_modsavestate.animation'] = 'Animación de guardado';
+$_lang['setting_modsavestate.animation_desc'] = 'Muestra un indicador animado al guardar.';
+$_lang['setting_modsavestate.resource_enabled'] = 'Recursos';
+$_lang['setting_modsavestate.resource_enabled_desc'] = 'Mostrar el estado de guardado en Recursos.';
+$_lang['setting_modsavestate.template_enabled'] = 'Plantillas';
+$_lang['setting_modsavestate.template_enabled_desc'] = 'Mostrar el estado de guardado en Plantillas.';
+$_lang['setting_modsavestate.chunk_enabled'] = 'Chunks';
+$_lang['setting_modsavestate.chunk_enabled_desc'] = 'Mostrar el estado de guardado en Chunks.';
+$_lang['setting_modsavestate.snippet_enabled'] = 'Snippets';
+$_lang['setting_modsavestate.snippet_enabled_desc'] = 'Mostrar el estado de guardado en Snippets.';
+$_lang['setting_modsavestate.plugin_enabled'] = 'Plugins';
+$_lang['setting_modsavestate.plugin_enabled_desc'] = 'Mostrar el estado de guardado en Plugins.';

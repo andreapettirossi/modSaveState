@@ -1,0 +1,9 @@
+modSaveState 1.0.0-beta1
+Know when it's saved.
+
+Test on a backed-up MODX Revolution 3 staging site first.
+Disable any older SaveState plugin before installing modSaveState. Keep the original name for rollback.
+Clear the MODX cache and reopen your editor. Filter System Settings by modsavestate to configure the button.
+modSaveState only changes the Manager interface. Always check MODX error messages.
+Designed by Andrea Pettirossi
+https://metododisegno.com

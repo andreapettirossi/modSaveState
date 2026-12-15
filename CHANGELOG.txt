@@ -1,0 +1,4 @@
+1.0.0-beta1
+- Package the 0.1.3 prototype for MODX Revolution 3.
+- Add global and per-editor controls, a saved color, an optional saved label and a spinner toggle.
+- Include English, Italian and Spanish labels and settings.
