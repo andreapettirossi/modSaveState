@@ -24,6 +24,43 @@ modSaveState was born out of this simple everyday frustration.
 
 It transforms the native MODX Save button into a visual status indicator, giving you immediate feedback throughout your editing workflow while preserving the original Manager functionality.
 
+---
+
+<h2 align="center">See it in action.</h2>
+
+<h3 align="center">Native MODX fields</h3>
+
+<p align="center">
+  <img src="./modsavestate-description.gif"
+       alt="modSaveState detecting changes in a native MODX description field"
+       width="100%">
+</p>
+
+<p align="center">
+  <em>Make a change. Save it. Know it's saved.</em>
+</p>
+
+<br>
+
+<h3 align="center">Ace Editor</h3>
+
+<p align="center">
+  <img src="./modsavestate-ace.gif"
+       alt="modSaveState detecting code changes in the Ace editor"
+       width="100%">
+</p>
+
+<p align="center">
+  <em>The same instant feedback, even when editing code.</em>
+</p>
+
+<p align="center">
+  Featuring <a href="https://github.com/andreapettirossi/AceViewport">AceViewport</a>
+  for dynamic editor sizing.
+</p>
+
+---
+
 ## How it works
 
 | Status | Button | Appearance |
